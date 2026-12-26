@@ -77,8 +77,8 @@ sections:
     title: Personal Projects
     items:
       - "**PayNest** — mini wallet (Spring Boot, JavaScript, PostgreSQL)"
+      - "**OwlPost** — social networking platform (Spring Boot, React, Spring Security, JPA, and H2)"
       - "**StormLine** — weather-aware truck routing app (React, TypeScript, Django, REST APIs)"
-      - "**WeightingMS** — dyestuff weighing station (Django, Alpine.js, PostgreSQL)"
       - "**Journal** — daily logs app, built full-stack solo (Django, Vue, TypeScript, Bootstrap)"
       - "**AI Interview Simulator** — interview chatbot (Python, LangChain, Streamlit)"
       - "**anish0m's Site** — personal website, built and deployed solo (Django, SQLite, Bootstrap)"
